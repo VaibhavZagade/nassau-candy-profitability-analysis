@@ -41,13 +41,13 @@ To demonstrate versatility, the same business problem was solved three ways:
 ## 📊 Dashboard Preview
 
 ### Page 1 — Executive Overview
-![Overview](powerbi/screenshots/dashboard_overview.png)
+![Overview](dashboard_overview.png)
 
 ### Page 2 — Profitability Analysis (Product Performance & Pareto)
-![Profitability](powerbi/screenshots/dashboard_profitability.png)
+![Profitability](dashboard_profitability.png)
 
 ### Page 3 — Pricing & Cost Efficiency Analysis
-![Pricing](powerbi/screenshots/dashboard_pricing.png)
+![Pricing](dashboard_pricing.png)
 
 ---
 
